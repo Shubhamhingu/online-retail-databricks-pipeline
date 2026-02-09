@@ -1,4 +1,26 @@
-# Online Retail
+# Online Retail Data Pipeline (Databricks)
+
+This project implements a Medallion Architecture using Databricks:
+
+Bronze:
+- Raw streaming ingestion
+- Data quality checks
+
+Silver:
+- Data cleaning
+- Type casting
+- Deduplication
+- Feature engineering
+
+Gold:
+- Business aggregations
+- Revenue, orders, customer insights
+
+Tech Stack:
+- Databricks
+- Delta Live Tables
+- PySpark
+- Unity Catalog
 
 This folder defines all source code for the 'Online Retail' pipeline:
 
