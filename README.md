@@ -22,6 +22,9 @@ Tech Stack:
 - PySpark
 - Unity Catalog
 
+#### Architecture Diagram
+<img src="Online Retail Architecture.png"></img>
+
 This folder defines all source code for the 'Online Retail' pipeline:
 
 - `explorations`: Ad-hoc notebooks used to explore the data processed by this pipeline.
